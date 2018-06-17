@@ -1,6 +1,8 @@
 exchange-plugin-demo
 ====================
 
+The demo project is here [exhange-plugin-demo][2].
+
 This is a ```exchange``` plugin demo, plugin host project here [exchange][1].
 
 ### How to create a plugin
@@ -380,3 +382,4 @@ copy the final jar file to the ```~/plugins``` dir:
 #### 7. Change the ```translate_config.ini``` file and run.
 
 [1]: https://github.com/onlynight/exchange
+[2]: https://github.com/onlynight/exhange-plugin-demo
