@@ -19,7 +19,11 @@
 4. Copy the file you want to translate in the tools path.
 5. run the script ```run.bat``` or ```run.sh```, it depends on your system.
 
+## Create Plugins
+
+[Create Plugins][4]
 
 [1]: https://github.com/onlynight/exchange/wiki
 [2]: https://github.com/onlynight/exchange/releases
 [3]: http://www.oracle.com/technetwork/java/javase/downloads/index.html
+[4]: https://github.com/onlynight/exchange/wiki/Create-Plugins
