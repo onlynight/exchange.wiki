@@ -289,16 +289,27 @@ the file.
 ```json
 [
 	{
-		"key": "zh-CN", // language name in support_language.txt
-		"value": "zh-Hans.lproj" // out result folder name
+		"key": "zh-CN",
+		"value": "zh-Hans.lproj"
 	},
-	
-	// this could generate with code, so you can use code to simplify this config.
 	{
         "key": "en",
         "value": "en.lproj"
     }
 ]
+```
+
+```
+"key": "zh-CN", // language name in support_language.txt
+"value": "zh-Hans.lproj" // out result folder name
+```
+
+```
+// this could generate with code, so you can use code to simplify this config.
+{
+    "key": "en",
+    "value": "en.lproj"
+}
 ```
 
 #### 5. Create final translator class.
@@ -326,6 +337,19 @@ define the plugin important infomation:
 
 ```json
 {
+	"platform": "baidu",
+	"plugins": [
+		{
+			"name": "BaiduChTextTranslator",
+			"textType": "ch-text",
+			"entryPoint": "io.github.onlynight.exchange.plugin.demo.BaiduChTextTranslator" // the plugin class
+		}
+	]
+}
+```
+
+```
+{
 	"platform": "baidu", // translate platform, that will use in config file
 	// you can define multi plugins here.
 	"plugins": [
@@ -337,6 +361,8 @@ define the plugin important infomation:
 	]
 }
 ```
+
+
 
 #### 6. Build final jar files
 
