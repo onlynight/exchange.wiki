@@ -13,11 +13,14 @@
     + **youdao** just like **baidu**.
     + ```apiUrl``` this param may not change, it just support you a way to change if need.
     + ```textType``` set the source typed text type, official support android and ios strings doc.
-    + ```sourceLanguage``` source language, ```destinationLanguage``` destination language, the value you can find in ```support_language.txt```.
+    + ```sourceLanguage``` source language
+    + ```destinationLanguage``` destination language, the value you can find in ```support_language.txt```.
+    It can be a single value, or a list value, or special "all" value.
     + ```sourceFilePath``` translate file path, plugin will scan the path to translate. 
     it should in your tools root path, it is a **RELATIVE** path.
 4. Copy the file you want to translate in the tools path.
 5. run the script ```run.bat``` or ```run.sh```, it depends on your system.
+
 
 ```ini
 [platform key]
